@@ -34,6 +34,9 @@
     * 1mA in sleep state
     * [Adafruit Fona 808](https://www.adafruit.com/product/2636)
     * [AliExpress breakout board, no antennas](https://www.aliexpress.com/item/GSM-GPS-SIM808-Breakout-Board-SIM808-core-board-2-in-1-Quad-band-GSMGPRS-Module-Integrated/32728910086.html) : $12.35
+        * [IPEX GSM antenna](https://www.aliexpress.com/item/Free-Shipping-2pcs-Notebook-mini-pci-network-card-GSM-2G-3G-Antenna-PCB-Internal-antenna-i/32285120251.html) : $0.43
+        * [Molex 1462200200 IPEX GPS antenna](https://www.digikey.be/product-detail/en/molex-llc/1462200200/WM12964-ND/5982800) : €3.05
+        * [Generic IPEX GPS antenna](https://www.aliexpress.com/item/1pcs-GPS-antenna-28dB-High-Gain-Cirocomm-ceramic-patch-internal-GPS-active-antenna-1575-42MHZ-28/32813703004.html) : $4.95
 * [AI-thinker A7](http://en.ai-thinker.com/gprs?s[]=a7)
     * 22.8 * 19.8 mm
     * [AliExpress breakout board with antennas](https://www.aliexpress.com/item/GSM-GPS-SIM808-Breakout-Board-SIM808-core-board-2-in-1-Quad-band-GSMGPRS-Module-Integrated/32728910086.html)
@@ -41,9 +44,9 @@
 * [Quectel GC10](https://www.soselectronic.com/a_info/resource/Quectel/GC10_GSM_Specification_V1.0.pdf)
     * 17.6 * 15.9mm
 * Other, without GPS
-        * [Neoway M590E](http://www.neoway.com/en/product/detail.aspx?id=100000009969378&nodecode=105010001) : Very cheap, 2.5mA in sleep state
-        * A6 GPRS module: 3mA in sleep state
-        * SIM800L
+    * [Neoway M590E](http://www.neoway.com/en/product/detail.aspx?id=100000009969378&nodecode=105010001) : Very cheap, 2.5mA in sleep state
+    * A6 GPRS module: 3mA in sleep state
+    * SIM800L
 ### 3G
 * [SimCom SIM5320](https://cdn-shop.adafruit.com/datasheets/SIM5320_Hardware+Design_V1.07.pdf)
     * 2.5mA in sleep state
