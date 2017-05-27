@@ -2,7 +2,7 @@
 * WiFi : only in inhabited areas, presence of access points doesn't mean they allow them to be used to user data to the service.
 * Satellite : worldwide coverage outdoors, but too expensive
 * **Cellular** : worlwide coverage both indoors & outdoors, relatively cheap
- * 2G already phased out in Japan, US to follow in 2020.
+    * 2G already phased out in Japan, US to follow in 2020.
 ## Choice of cellular communications provider
 * [Particle IO](https://www.particle.io):
     * Access to Particle Cloud : free for prototyping
@@ -30,9 +30,23 @@
 ## GSM Modem
 ### 2G
 * [SimCom SIM808](https://cdn-shop.adafruit.com/product-files/2637/SIM808_Hardware+Design_V1.02.pdf)
+    * 24 * 24 mm
     * 1mA in sleep state
+    * [Adafruit Fona 808](https://www.adafruit.com/product/2636)
+    * [AliExpress breakout board, no antennas](https://www.aliexpress.com/item/GSM-GPS-SIM808-Breakout-Board-SIM808-core-board-2-in-1-Quad-band-GSMGPRS-Module-Integrated/32728910086.html) : $12.35
+* [AI-thinker A7](http://en.ai-thinker.com/gprs?s[]=a7)
+    * 22.8 * 19.8 mm
+    * [AliExpress breakout board with antennas](https://www.aliexpress.com/item/GSM-GPS-SIM808-Breakout-Board-SIM808-core-board-2-in-1-Quad-band-GSMGPRS-Module-Integrated/32728910086.html)
+    * Information mainly in chinese
 * [Quectel GC10](https://www.soselectronic.com/a_info/resource/Quectel/GC10_GSM_Specification_V1.0.pdf)
     * 17.6 * 15.9mm
+* Other, without GPS
+        * [Neoway M590E](http://www.neoway.com/en/product/detail.aspx?id=100000009969378&nodecode=105010001) : Very cheap, 2.5mA in sleep state
+        * A6 GPRS module: 3mA in sleep state
+        * SIM800L
 ### 3G
 * [SimCom SIM5320](https://cdn-shop.adafruit.com/datasheets/SIM5320_Hardware+Design_V1.07.pdf)
     * 2.5mA in sleep state
+    * [Adafruit FONA 3G Cellular Breakout](https://www.adafruit.com/product/2696)
+    * EU or US version : 3G uses different frequency bands in these regions
+    * [AliExpress](https://www.aliexpress.com/item/SIM5320E-3G-Module-GSM-GPRS-GPS-Modules-for-Arduino-51-STM32-AVR-MCU/32762510143.html)
