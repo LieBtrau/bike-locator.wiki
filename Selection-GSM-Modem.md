@@ -1,5 +1,11 @@
+# Requirements
+* Low standby current
+* Availability of breakout boards, user libraries
+* Long-life technology : in US and Japan, 2G is getting obsolete (2017), in Europe it's still frequently used both for industrial and user applications.
+* Worldwide use : 3G uses different frequency bands in these regions
+
 # 2G
-* [SimCom SIM868](http://simcomm2m.com/en/module/detail.aspx?id=145)
+* **[SimCom SIM868](http://simcomm2m.com/en/module/detail.aspx?id=145)**
     * 650uA sleep state
     * Development Boards
         * [AND BK-SIM868](https://www.aliexpress.com/item/SIM868-GSM-GPRS-GPS-CELLULAR-MODULE-MINI-SIM868-board-SIM868-breakout-board-instead-of-SIM808-free/32780790201.html)
