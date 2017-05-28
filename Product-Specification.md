@@ -5,4 +5,4 @@
     * 2G already phased out in Japan, US to follow in 2020.
 
 # Key components
-## GSM Modem
+* [GSM Modem](https://github.com/LieBtrau/bike-locator/wiki/Selection-GSM-Modem)
