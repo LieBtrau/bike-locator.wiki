@@ -29,6 +29,10 @@
 # Key components
 ## GSM Modem
 ### 2G
+* [SimCom SIM868](http://simcomm2m.com/en/module/detail.aspx?id=145)
+    * 650uA sleep state
+    * [AliExpress breakout](https://www.aliexpress.com/item/SIM868-GSM-GPRS-GPS-CELLULAR-MODULE-MINI-SIM868-board-SIM868-breakout-board-instead-of-SIM808-free/32780790201.html)
+        * 37 * 37 mm
 * [SimCom SIM808](https://cdn-shop.adafruit.com/product-files/2637/SIM808_Hardware+Design_V1.02.pdf)
     * 24 * 24 mm
     * 1mA in sleep state
