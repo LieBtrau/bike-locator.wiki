@@ -5,4 +5,8 @@
     * 2G already phased out in Japan, US to follow in 2020.
 
 # Key components
-* [GSM Modem](https://github.com/LieBtrau/bike-locator/wiki/Selection-GSM-Modem)
+* [GSM Modem](https://github.com/LieBtrau/bike-locator/wiki/Selection-GSM-Modem) : SimCom SIM868
+    * Low sleep current : 650uA
+    * 2G (no 3G module achieves such a low sleep current)
+    * Availability of open source libraries and user experience.
+* [MCU Platform]()
