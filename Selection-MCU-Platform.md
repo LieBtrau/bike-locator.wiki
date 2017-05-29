@@ -10,6 +10,12 @@
 * **[ESP-12F](https://www.aliexpress.com/item/2015-New-version-1PCS-ESP-12F-ESP-12E-upgrade-ESP8266-remote-serial-Port-WIFI-wireless-module/32521015580.html)** : $1.74
      * Popular module
      * RST & GPIO16 broken out
+     * Deep-sleep usage : [wire GPIO16 to RST](http://www.esp8266.com/wiki/doku.php?id=esp8266_power_usage)
+        * Connnect RST & GPIO16
+        * Remove power LED
+# [Particle Photon](https://docs.particle.io/datasheets/photon-datasheet/)
+    * Expensive
+    * Wifi/MCU Combo module
 
 # ESP-WROOM-32
 * Bluetooth + WiFi
