@@ -9,4 +9,4 @@
     * Low sleep current : 650uA
     * 2G (no 3G module achieves such a low sleep current)
     * Availability of open source libraries and user experience.
-* [MCU Platform]()
+* [MCU Platform](https://github.com/LieBtrau/bike-locator/wiki/Selection-MCU-Platform) : ESP12F
