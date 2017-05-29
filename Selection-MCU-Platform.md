@@ -4,6 +4,12 @@
 * Open Source libraries & examples
 
 # ESP8266
+* [ESP-14](https://www.aliexpress.com/item/2015-New-version-1PCS-ESP8266-serial-WIFI-model-ESP-14-Authenticity-Guaranteed-Internet-of-things/32519152948.html) : $2.02
+     * [STM8 + ESP8266 in one module](https://github.com/hexagon5un/hackaday_esp-14_power_meter/tree/master/docs)
+     * Seems to be hardly usable
+* **[ESP-12F](https://www.aliexpress.com/item/2015-New-version-1PCS-ESP-12F-ESP-12E-upgrade-ESP8266-remote-serial-Port-WIFI-wireless-module/32521015580.html)** : $1.74
+     * Popular module
+     * RST & GPIO16 broken out
 
 # ESP-WROOM-32
 * Bluetooth + WiFi
