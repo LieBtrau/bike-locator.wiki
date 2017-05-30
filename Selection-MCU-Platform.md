@@ -4,6 +4,7 @@
 * Open Source libraries & examples
 
 # ESP8266
+* [Sparkfun ESP8266 Thing](https://www.sparkfun.com/products/13231)
 * [ESP-14](https://www.aliexpress.com/item/2015-New-version-1PCS-ESP8266-serial-WIFI-model-ESP-14-Authenticity-Guaranteed-Internet-of-things/32519152948.html) : $2.02
      * [STM8 + ESP8266 in one module](https://github.com/hexagon5un/hackaday_esp-14_power_meter/tree/master/docs)
      * Seems to be hardly usable
@@ -13,6 +14,8 @@
      * Deep-sleep usage : [wire GPIO16 to RST](http://www.esp8266.com/wiki/doku.php?id=esp8266_power_usage)
         * Connnect RST & GPIO16
         * Remove power LED
+        * Pull up GPIO0 & GPIO2, Pull down GPIO15 : boot from flash
+     * [ESP8266 Development board](https://www.aliexpress.com/item/1PCS-Wireless-module-CH340-NodeMcu-V3-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266/32665100123.html), more info on [GitHub](https://github.com/nodemcu/nodemcu-devkit)
 # [Particle Photon](https://docs.particle.io/datasheets/photon-datasheet/)
 * Expensive
 * Wifi/MCU Combo module
