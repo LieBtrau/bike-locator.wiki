@@ -14,8 +14,8 @@
         * Connnect RST & GPIO16
         * Remove power LED
 # [Particle Photon](https://docs.particle.io/datasheets/photon-datasheet/)
-    * Expensive
-    * Wifi/MCU Combo module
+* Expensive
+* Wifi/MCU Combo module
 
 # ESP-WROOM-32
 * Bluetooth + WiFi
