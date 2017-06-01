@@ -25,7 +25,7 @@
     * 28dB gain
     * VSWR < 2
     * 100mm long wire
-* [Taoglas AGGBP.25B.07.0060A](https://www.digikey.be/product-detail/en/taoglas-limited/AGGBP.25B.07.0060A/931-1406-ND/5287274)
+* [Taoglas AGGBP.25B.07.0060A](https://www.digikey.be/product-detail/en/taoglas-limited/AGGBP.25B.07.0060A/931-1406-ND/5287274) : €19.76
     * 1.8 (5mA) - 5.5V (23mA)
     * 25 x 25 mm
     * 28dB gain
