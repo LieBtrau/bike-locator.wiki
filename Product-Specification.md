@@ -10,3 +10,9 @@
     * 2G (no 3G module achieves such a low sleep current)
     * Availability of open source libraries and user experience.
 * [MCU Platform](https://github.com/LieBtrau/bike-locator/wiki/Selection-MCU-Platform) : ESP12F
+
+# Power management
+* Main power source is 6Vac/3W from hub alternator on the front wheel of the bike
+* AC converted to correct main DC voltage with SEPIC.
+* Main DC voltage used for LiPo charger : MCP73831
+* LiPo cell : 
