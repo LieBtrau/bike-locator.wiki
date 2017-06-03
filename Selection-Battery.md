@@ -15,9 +15,9 @@ On HobbyKing, the [LiPo finder](https://hobbyking.com/en_us/lipo.html) can be us
     * 48 x 33 x 6mm
     * 1C constant discharge
 ## Round cells
-* [Dolidada](https://www.aliexpress.com/item/4pcs-set-Brand-New-18650-battery-3-7V-9900mAh-rechargeable-li-ion-battery-for-Led/32805298818.html) : 4pcs = $6.71
+* [PKCell ICR18650](https://www.aliexpress.com/item/2Pcs-PKCELL-3-7V-2200mah-18650-Li-ion-Bateria-Battery-ICR-18650-Lithium-Rechargeable-Batteries-For/32799409231.html) : 2pcs = $7.29
     * 3.7V
-    * 9900mAh, nominal capacity < 700mAh?
+    * 2200mAh
 * [Turnigy nano-tech 1200mah 1S 15C Round Cell](https://hobbyking.com/en_us/turnigy-nano-tech-1200mah-1s-15c-round-cell.html) : $2.80
     * 3.7V
     * 1200mAh
