@@ -7,6 +7,7 @@
 # 2G
 * **[SimCom SIM868](http://simcomm2m.com/en/module/detail.aspx?id=145)**
     * 650uA sleep state
+    * Hologram.io has a [helper library](https://github.com/hologram-io/hologram-SIMCOM)
     * Development Boards
         * [AND BK-SIM868](https://www.aliexpress.com/item/SIM868-GSM-GPRS-GPS-CELLULAR-MODULE-MINI-SIM868-board-SIM868-breakout-board-instead-of-SIM808-free/32780790201.html) : $17
             * 37 * 37 mm
