@@ -9,6 +9,7 @@
     * Low sleep current : 650uA
     * 2G (no 3G module achieves such a low sleep current)
     * Availability of open source libraries and user experience.
+    * Includes GPS receiver
 * [GSM Antenna](https://github.com/LieBtrau/bike-locator/wiki/Selection-GSM-Antenna)
 * [GPS Antenna](https://github.com/LieBtrau/bike-locator/wiki/Selection-GPS-Antenna)
 * [MCU Platform](https://github.com/LieBtrau/bike-locator/wiki/Selection-MCU-Platform) : ESP12F
