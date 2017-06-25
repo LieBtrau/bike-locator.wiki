@@ -7,22 +7,27 @@ On HobbyKing, the [LiPo finder](https://hobbyking.com/en_us/lipo.html) can be us
     * Weight : 23g
     * [EHAO 503562](https://www.aliexpress.com/item/3-7V-1250mAh-503562-Lithium-Polymer-LiPo-Rechargeable-Battery-For-Mp3-GPS-PSP-DVD-mobile-phone/32736579149.html) : $8.50
 * [Mi Mo 11894](https://www.aliexpress.com/item/3-7V-1000MAH-1200mAh-25C-Lipo-Battery-For-RC-Walkera-WKLIPO-5-10-5G4Q3-SYMA-S006/32610930315.html) : $3.13
-    * Capcity:1200MAh
+    * Capacity:1200MAh
     * Continuous Discharge Rate: 25C
     * Size: 62.8mm x 30.3mm x7.3mm
     * Voltage: 3.7V
 * [Turnigy 1200mAh 1S 1C Lipoly w/ 2 Pin JST-PH Connector](https://hobbyking.com/en_us/turnigy-1200mah-3-7v-w-2-pin-jst-ph.html) : $4.00
     * 48 x 33 x 6mm
     * 1C constant discharge
+
 ## Round cells
+* [Oege](https://www.amazon.de/Lithium-Ersatzakku-Werkzeug-Modellbau-wiederaufladbar/dp/B00J3QEX3M) : €4.49 (+ €2.50)
+    * 3.7V / 2800mAh
+* [Samsung ICR18650-26](https://www.amazon.de/Samsung-SDI-ICR18650-26F-01-Industriezelle-LiNiMnCoO2/dp/B006LZHUOM) : €5.19 (+ €1.00)
+    * 3.7V / 2550mAh
 * [PKCell ICR18650](https://www.aliexpress.com/item/2Pcs-PKCELL-3-7V-2200mah-18650-Li-ion-Bateria-Battery-ICR-18650-Lithium-Rechargeable-Batteries-For/32799409231.html) : 2pcs = $7.29
-    * 3.7V
-    * 2200mAh
-* [Turnigy nano-tech 1200mah 1S 15C Round Cell](https://hobbyking.com/en_us/turnigy-nano-tech-1200mah-1s-15c-round-cell.html) : $2.80
+    * 3.7V / 2200mAh
+* [Turnigy nano-tech 1200mah 1S 15C Round Cell](https://hobbyking.com/en_us/turnigy-nano-tech-1200mah-1s-15c-round-cell.html) : $2.80 (+€6.52 shipping to Belgium)
     * 3.7V
     * 1200mAh
     * 58 x 15 mm
     * 15C constant discharge
+* Farnell, RS only offers batteries at prices > €8. Conrad is also more expensive than Amazon.
 
 
 
