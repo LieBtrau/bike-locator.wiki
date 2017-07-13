@@ -16,17 +16,21 @@ On HobbyKing, the [LiPo finder](https://hobbyking.com/en_us/lipo.html) can be us
     * 1C constant discharge
 
 ## Round cells
+* [Samsung INR18650-35E](https://www.amazon.de/Samsung-SDI-ICR18650-26F-01-Industriezelle-LiNiMnCoO2/dp/B006LZHUOM) : €9.36(+ €1.00)
+    * 3.7V / 3500mAh
+    * [Battery review](http://lygte-info.dk/info/BatteriesRidiculousRatings%20UK.html)
+* [Sanyo/Panasonic NCR18650GA 3500mAh (Red)](https://www.amazon.de/Sanyo-Panasonic-NCR18650GA-6V-3500mAh/dp/B06VT9WFTD)
+    * 3.7V / 3500mAh
+    * [Battery review](http://lygte-info.dk/info/BatteriesRidiculousRatings%20UK.html)
 * [Oege](https://www.amazon.de/Lithium-Ersatzakku-Werkzeug-Modellbau-wiederaufladbar/dp/B00J3QEX3M) : €4.49 (+ €2.50)
     * 3.7V / 2800mAh
-* [Samsung ICR18650-26](https://www.amazon.de/Samsung-SDI-ICR18650-26F-01-Industriezelle-LiNiMnCoO2/dp/B006LZHUOM) : €5.19 (+ €1.00)
-    * 3.7V / 2550mAh
-* [PKCell ICR18650](https://www.aliexpress.com/item/2Pcs-PKCELL-3-7V-2200mah-18650-Li-ion-Bateria-Battery-ICR-18650-Lithium-Rechargeable-Batteries-For/32799409231.html) : 2pcs = $7.29
-    * 3.7V / 2200mAh
+* [PKCell ICR18650](https://www.amazon.de/Samsung-SDI-INR18650-35E-Akku-LiNiMnCoO2/dp/B0176HVMX8) 
 * [Turnigy nano-tech 1200mah 1S 15C Round Cell](https://hobbyking.com/en_us/turnigy-nano-tech-1200mah-1s-15c-round-cell.html) : $2.80 (+€6.52 shipping to Belgium)
     * 3.7V
     * 1200mAh
     * 58 x 15 mm
     * 15C constant discharge
+* Ultrafire to be avoided
 * Farnell, RS only offers batteries at prices > €8. Conrad is also more expensive than Amazon.
 
 
