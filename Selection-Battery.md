@@ -26,8 +26,6 @@ There are two types of NiMH-cells.  The regular type has a high capacity (up to 
     * [NKON Reseller](https://www.nkon.nl/rechargeable/18650-size/sanyo-18650ga.html)
     * 3.7V / 3500mAh
     * [Battery review](http://lygte-info.dk/review/batteries2012/Sanyo%20NCR18650GA%203500mAh%20(Red)%20UK.html)
-* [Oege](https://www.amazon.de/Lithium-Ersatzakku-Werkzeug-Modellbau-wiederaufladbar/dp/B00J3QEX3M) : €4.49 (+ €2.50)
-    * 3.7V / 2800mAh
 * [PKCell ICR18650](https://www.amazon.de/Samsung-SDI-INR18650-35E-Akku-LiNiMnCoO2/dp/B0176HVMX8) 
 * [Turnigy nano-tech 1200mah 1S 15C Round Cell](https://hobbyking.com/en_us/turnigy-nano-tech-1200mah-1s-15c-round-cell.html) : $2.80 (+€6.52 shipping to Belgium)
     * 3.7V
