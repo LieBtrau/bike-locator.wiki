@@ -1,6 +1,12 @@
-# LiPo Battery
+# NiMH
+There are two types of NiMH-batteries.  The regular type has a high capacity (up to 2700mAh), but high self-discharge.  The low self-discharge type has a slightly smaller capacity, but is [recommended](http://nimhbatterytest.org/) in most cases.
+* [Panasonic BK-3MCCE/4BE Eneloop](https://www.amazon.de/Panasonic-eneloop-Ladezyklen-geringe-Selbstentladung/dp/B00IWS52MI) : €8.88 (4 cells)
+    * 1900mAh / 1.2V
+
+# Lithium (Li-Ion & LiPo)
+## LiPo Battery
 On HobbyKing, the [LiPo finder](https://hobbyking.com/en_us/lipo.html) can be used to quickly find your batteries.
-## Rectangular shaped cells
+### Rectangular shaped cells
 * [Adafruit 258](https://www.adafruit.com/product/258) : $9.95
     * 1200mAh / 3.7V
     * Can also be bought in large quantities from [LiPol Battery Co., Ltd](http://lipolbattery.com/lithium%20polymer%20battery.html)
@@ -15,8 +21,9 @@ On HobbyKing, the [LiPo finder](https://hobbyking.com/en_us/lipo.html) can be us
     * 48 x 33 x 6mm
     * 1C constant discharge
 
-## Round cells
-* [Samsung INR18650-35E](https://www.amazon.de/Samsung-SDI-ICR18650-26F-01-Industriezelle-LiNiMnCoO2/dp/B006LZHUOM) : €9.36(+ €1.00)
+### Round cells
+* [Samsung INR18650-35E](https://www.amazon.de/Samsung-SDI-INR18650-35E-Akku-LiNiMnCoO2/dp/B0176HVN0A) : €13.95(+ €1.00)
+    * 2 Cells
     * 3.7V / 3500mAh
     * [Battery review](http://lygte-info.dk/info/BatteriesRidiculousRatings%20UK.html)
 * [Sanyo/Panasonic NCR18650GA 3500mAh (Red)](https://www.amazon.de/Sanyo-Panasonic-NCR18650GA-6V-3500mAh/dp/B06VT9WFTD)
