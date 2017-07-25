@@ -12,7 +12,8 @@
 * [Comgate](http://www.comgate.nl)
     * Expensive : cheapest monthly fee is €4.70
 * **[Hologram IO](https://hologram.io)**
-    * SIM card : $5
+    * SIM card : [Free for developers](https://hologram.io/store/developer-global-iot-sim-card/), else $5
+    * Promo code DEVPLANBLASTOFF for free worldwide shipping
     * Cellular data fee : 
         * Plan : Pay as you go : $0.40/month + $0.60/MB (billed per KB)
         * Plan : Monthly : $0.60/month, includes 500KB data, 1$/MB over the usage limit
