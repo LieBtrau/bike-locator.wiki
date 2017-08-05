@@ -24,6 +24,7 @@
 
 # LoRa
 * Little choice of LoraWan kits: [AllThingsTalk](http://www.allthingstalk.com/lorawan-track-and-trace)
+* [2nd provider in Belgium](http://www.wirelessthings.be)
 * Unknown subscription cost for kit after 6 months
 * Network coverage not as good as SigFox
 
