@@ -1,3 +1,4 @@
+# Cellular
 * [Particle IO](https://www.particle.io):
     * Access to Particle Cloud : free for prototyping
     * Cellular data fee : $3/month + $1/MB when > 1MB
@@ -20,3 +21,13 @@
     * 2G/GPRS, 3G HSPDA, 4G LTE compatible
     * up to 250K events/month, no guarantee on uptime
     * includes SDK, RestAPI (to be avoided because of [big overhead](https://medium.com/hologram-io/hologram-io-data-usage-breakdown-3fc48f7a24c8)), encrypted communications
+
+# LoRa
+* Little choice of LoraWan kits: [AllThingsTalk](http://www.allthingstalk.com/lorawan-track-and-trace)
+* Unknown subscription cost for kit after 6 months
+* Network coverage not as good as SigFox
+
+# SigFox
+* Limited data usage : 140 x 12bytes/day
+* Eval kits available that include 1 year connectivity.  After that first year, what then?  Probably a subscription of about €2/month.
+* Wide coverage in Western EU
