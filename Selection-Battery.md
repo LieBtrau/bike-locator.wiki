@@ -34,6 +34,9 @@ There are two types of NiMH-cells.  The regular type has a high capacity (up to 
     * 15C constant discharge
 * Ultrafire to be avoided
 * Farnell, RS only offers cells and batteries at prices > €8. Conrad is also more expensive than Amazon.
+* Protection circuit needed:
+    * [AliExpress: how to connect](https://www.aliexpress.com/item/2PCS-a-lot-1S-3-7V-3A-li-ion-BMS-PCM-battery-protection-board-pcm-for/32688006795.html)
+    * [AliExpress order](https://www.aliexpress.com/item/5PCS-LOT-1S-3-7V-3A-li-ion-BMS-PCM-battery-protection-board-pcm-for-18650/32674571830.html)
 
 ### Rectangular shaped cells & battery packs
 On HobbyKing, the [LiPo finder](https://hobbyking.com/en_us/lipo.html) can be used to quickly find your batteries.
