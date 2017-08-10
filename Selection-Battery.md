@@ -5,7 +5,7 @@
 |Energy consumer price [Wh/€] | 1.07 | **3.00** |
 |Specific energy [Wh/kg] | 84.4 | **259** |
 |Energy density [Wh/l] | 280 | **706** |
-|Cycle durability [# of cycles] | **2100** | 500 |
+|(Energy over lifetime)/V (=mAh*cyclecount) [J/V] | **14.4M** | 6.6M |
 |Self discharge rate [%/month] | **3** (wikipedia) | 8(wikipedia) |
 |Safety level | **safe for consumers** | not safe for consumers | 
 
