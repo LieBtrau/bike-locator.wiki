@@ -9,7 +9,7 @@
     * 650uA sleep state
     * Hologram.io has a [helper library](https://github.com/hologram-io/hologram-SIMCOM)
     * Development Boards
-        * [UNV-SIM868](https://www.banggood.com/SIM868-Development-Board-GSM-GPRS-Bluetooth-GPS-Module-No-Antenna-Version-p-1159464.html), more info on [TaoBao](https://world.tmall.com/item/551838609038.htm) : $19.63
+        * [UNV-SIM868](https://www.aliexpress.com/item/SIM868-GSM-GPRS-GPS-BT-CELLULAR-MODULE-MINI-SIM868-board-SIM868-breakout-board-instead-of-SIM808/32827367795.html), more info on [TaoBao](https://world.tmall.com/item/551838609038.htm) : €14.39
         * [AND BK-SIM868](https://www.aliexpress.com/item/SIM868-GSM-GPRS-GPS-CELLULAR-MODULE-MINI-SIM868-board-SIM868-breakout-board-instead-of-SIM808-free/32780790201.html) : $17
             * 37 * 37 mm
         * [MikroE MIKROE-2440](https://shop.mikroe.com/click/wireless-connectivity/gsmgnss-2)
