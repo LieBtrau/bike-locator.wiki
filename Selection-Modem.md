@@ -4,6 +4,17 @@
 * Long-life technology : in US and Japan, 2G is getting obsolete (2017), in Europe it's still frequently used both for industrial and user applications.
 * Worldwide use : 3G uses different frequency bands in these regions
 
+# NB-IOT
+## LTE Cat M1 (eMTC)
+* Data rate : 1Mbps
+* Latency : 15ms
+* [U-Blox Sara R4](https://www.u-blox.com/en/product/sara-r4-series)
+
+## LTE Cat NB1 (NB-IoT)
+* Data rate : 250kbps
+* Latency : 10s
+* [U-Blox Sara N2](https://www.u-blox.com/en/product/sara-n2-series)
+
 # 2G
 * **[SimCom SIM868](http://simcomm2m.com/en/module/detail.aspx?id=145)**
     * 650uA sleep state
@@ -30,6 +41,7 @@
     * A6 GPRS module: 3mA in sleep state
     * SIM800L
 # 3G
+Is too power hungry.
 * [SimCom SIM5320](https://cdn-shop.adafruit.com/datasheets/SIM5320_Hardware+Design_V1.07.pdf)
     * 2.5mA in sleep state
     * [Adafruit FONA 3G Cellular Breakout](https://www.adafruit.com/product/2696)
