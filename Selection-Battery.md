@@ -1,3 +1,8 @@
+# Battery configurations
+* NiMH and Li-Ion can be parallelled without trouble.  Check the cell voltage before connecting.
+* It might be more beneficial for some applications to use 3S2P configuration with a boost converter instead of 6S1P that delivers enough voltage.  A double string of cells has only half the internal resistance of a single string.  For higher current apps (e.g. a bike light with 1.5A load current) this can make a difference.
+* [Reference](http://batteryuniversity.com/learn/article/serial_and_parallel_battery_configurations)
+
 # NiMH versus Li-Ion
 
 |   | NiMH | Li-Ion |
@@ -12,6 +17,7 @@
 # NiMH
 There are two types of NiMH-cells.  The regular type has a high capacity (up to 2700mAh), but high self-discharge.  The low self-discharge type has a slightly smaller capacity, but is [recommended](http://nimhbatterytest.org/) in most cases.
 * [Panasonic BK-3MCCE/4BE Eneloop](https://www.amazon.de/Panasonic-eneloop-Ladezyklen-geringe-Selbstentladung/dp/B00IWS52MI) : €8.88 (4 cells)
+    * [Panasonic website](http://www.panasonic.com/my/consumer/battery-torchlight/battery/rechargeable-battery/bk-3mcce-aa-size.html)
     * 1900mAh / 1.2V
 
 # Lithium (Li-Ion & LiPo)
