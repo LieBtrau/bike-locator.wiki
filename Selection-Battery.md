@@ -5,8 +5,8 @@
 
 # NiMH versus Li-Ion
 
-|   | NiMH | Li-Ion |
-|---|------|--------|
+| Parameter | NiMH | Li-Ion |
+|-----------|------|--------|
 |Energy consumer price [Wh/€] | 1.07 | **3.00** |
 |Specific energy [Wh/kg] | 84.4 | **259** |
 |Energy density [Wh/l] | 280 | **706** |
