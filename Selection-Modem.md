@@ -4,16 +4,18 @@
 * Long-life technology : in US and Japan, 2G is getting obsolete (2017), in Europe it's still frequently used both for industrial and user applications.
 * Worldwide use : 3G uses different frequency bands in these regions
 
-# NB-IOT
-## LTE Cat M1 (eMTC)
-* Data rate : 1Mbps
-* Latency : 15ms
-* [U-Blox Sara R4](https://www.u-blox.com/en/product/sara-r4-series)
-
-## LTE Cat NB1 (NB-IoT)
-* Data rate : 250kbps
+# LTE Cat NB1 (NB-IoT)
+* not US (will invest in LTE-M)
+* Data rate : 170k-250kbps up, 50k-144kbps down
+* RX bandwidth : 200KHz
+* TX power : 23dBm
 * Latency : 10s
-* [U-Blox Sara N2](https://www.u-blox.com/en/product/sara-n2-series)
+* Antennas : 1
+* Duplex mode : half
+* Mobility : No connected mobility (only idle mode reselection)
+* Module manufacturers
+    * [U-Blox Sara N2](https://www.u-blox.com/en/product/sara-n2-series)
+    * [Digi XBee NB-IoT](https://www.digi.com/products/xbee-rf-solutions/embedded-cellular-modems/digi-xbee-cellular-nb-iot)
 
 # 2G
 * **[SimCom SIM868](http://simcomm2m.com/en/module/detail.aspx?id=145)**
