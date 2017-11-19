@@ -15,6 +15,7 @@
 * Mobility : No connected mobility (only idle mode reselection)
 * Module manufacturers
     * [U-Blox Sara N2](https://www.u-blox.com/en/product/sara-n2-series)
+    * [U-Blox SARA-R410M-02B, will be used by Hologram](https://www.u-blox.com/en/product/sara-r4-series)
     * [Digi XBee NB-IoT](https://www.digi.com/products/xbee-rf-solutions/embedded-cellular-modems/digi-xbee-cellular-nb-iot)
 
 # 2G
