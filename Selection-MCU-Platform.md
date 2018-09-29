@@ -21,7 +21,7 @@
 * Wifi/MCU Combo module
 
 # ESP-WROOM-32
-* Bluetooth + WiFi
+* Bluetooth Low Energy + WiFi
 * Dual core CPU
 * [AliExpress $4.45 module](https://www.aliexpress.com/item/ESP-32S-ESP-WROOM-32-ESP32-ESP-32-Bluetooth-and-WIFI-Dual-Core-CPU-with-Low/32802438946.html)
-* There is no Arduino IDE setup for this yet, nor is there a Lua or micropython port
+* There is an Arduino IDE setup for this now.
