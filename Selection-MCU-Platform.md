@@ -2,6 +2,9 @@
 * Built in WiFi
 * Low Power, availability of sleep modes
 * Open Source libraries & examples
+# nRF91
+* NB-IOT
+* GPS
 
 # ESP8266
 * [WeMos D1 Mini](https://www.aliexpress.com/item/D1-mini-Mini-NodeMcu-4M-bytes-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266-by/32651747570.html)
