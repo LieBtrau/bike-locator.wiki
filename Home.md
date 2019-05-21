@@ -4,3 +4,4 @@
 * [Sherlock](https://www.sherlock.bike/en/)
   * 1 week battery life
 * [ttgo t-beam](https://www.aliexpress.com/item/33004398871.html)
+* [RAK wireless modules](rakwireless.com)
