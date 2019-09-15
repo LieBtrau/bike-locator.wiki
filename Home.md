@@ -9,5 +9,6 @@
   * includes IOT-platform [Pybytes](https://pycom.io/solutions/software/pybytes/)
   * [Pytrack](https://pycom.io/product/pytrack/) expansion board: GPS, LiPo charger, Accelero
   * Multipack : GPy + Pytrack : €82.70
+  * SIM card not provided, [Hologram.io could be used](https://forum.pycom.io/topic/3021/gpy-with-hologram-io-sim/80?lang=en-US&page=2).
 * PyGo2 + cradle : small (42x24mm)
 * Particle IO (with IOT-platform): either WiFi+BLE or cellular+BLE
