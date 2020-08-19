@@ -1,4 +1,7 @@
 # Cellular
+* [Truphone](https://www.digikey.be/nl/resources/iot-resource-center/iot-cellular-data-plans)
+    * 2G/3G/4G/LTE : $7, 25MB/12months
+    * LTE-M : $5, 25MB/12months
 * [Particle IO](https://www.particle.io):
     * Access to Particle Cloud : free for prototyping
     * Cellular data fee : $3/month + $1/MB when > 1MB
